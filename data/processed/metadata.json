@@ -1,6 +1,14 @@
 {
   "target": "meantemp",
+  "window": 14,
+  "horizon": 1,
   "features": [
+    "meantemp",
+    "humidity",
+    "wind_speed",
+    "meanpressure"
+  ],
+  "features_smooth": [
     "meantemp_smooth",
     "humidity_smooth",
     "wind_speed_smooth",
@@ -8,8 +16,6 @@
     "doy_sin",
     "doy_cos"
   ],
-  "window": 30,
-  "horizon": 1,
   "train_end": "2015-12-31",
   "val_end": "2016-12-31",
   "smoothing_alpha": 0.5
